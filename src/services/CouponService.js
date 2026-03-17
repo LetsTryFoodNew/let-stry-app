@@ -1,7 +1,7 @@
 import axios from 'axios';
 // import { API_BASE_URL } from '@env';
 
-const API_BASE_URL = "https://api.letstryfoods.com"
+const API_BASE_URL = "https://apiv2.letstryfoods.com"
 
 const CouponService = {
   // Fetch all active coupons

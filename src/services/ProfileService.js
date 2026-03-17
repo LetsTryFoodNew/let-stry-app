@@ -1,7 +1,7 @@
 const API_BASE_URL = '';
 
 const getProfile = async (token) => {
-  const response = await fetch("https://api.letstryfoods.com/api/profile", {
+  const response = await fetch("https://apiv2.letstryfoods.com/api/profile", {
     method: "GET",
     headers: {
       "Authorization": `Bearer ${token}`,

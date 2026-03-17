@@ -50,6 +50,7 @@
     "react-native-maps": "^1.23.2",
     "react-native-pager-view": "^6.8.1",
     "react-native-permissions": "^5.4.0",
+    "react-native-render-html": "^6.3.4",
     "react-native-responsive-fontsize": "^0.5.1",
     "react-native-responsive-screen": "^1.4.2",
     "react-native-safe-area-context": "^5.4.0",

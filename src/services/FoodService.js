@@ -1,5 +1,5 @@
 // import { API_BASE_URL, SEARCH_BASE_URL } from '@env';
-const API_BASE_URL = "https://api.letstryfoods.com"
+const API_BASE_URL = "https://apiv2.letstryfoods.com"
 //http://192.168.1.14:5000/api/foods
 
 const SEARCH_BASE_URL = "https://recsys.letstryfoods.com"

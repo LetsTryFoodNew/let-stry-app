@@ -92,7 +92,7 @@ const handleVerify = async () => {
     const idToken = await currentUser.getIdToken();
     console.log(idToken)
     // ✅ Send Firebase ID token to backend
-    const response = await fetch("https://api.letstryfoods.com/api/user/login-firebase", {
+    const response = await fetch("https://apiv2.letstryfoods.com/api/user/login-firebase", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -119,8 +119,8 @@ const handleVerify = async () => {
       routes: [{ name: "MainApp" }],
     });
   } catch (error) {
-    console.error("Verification or backend login failed:", error);
-    setError("Invalid OTP or login failed");
+    console.error("", error);
+    setError("");
     setIsManualVerification(false);
   } finally {
     setLoading(false);

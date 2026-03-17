@@ -43,7 +43,7 @@ import crashlytics from '@react-native-firebase/crashlytics';
 
 export const fetchActiveEvents = async () => {
   // Define the URL right inside the function to be 100% safe.
-  const API_BASE_URL = "https://api.letstryfoods.com";
+  const API_BASE_URL = "https://apiv2.letstryfoods.com";
 
   try {
     const response = await fetch(`${API_BASE_URL}/api/events/active`);
