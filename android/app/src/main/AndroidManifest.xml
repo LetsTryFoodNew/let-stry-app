@@ -14,7 +14,8 @@
       android:theme="@style/AppTheme"
       android:supportsRtl="true"
       android:usesCleartextTraffic="true"
-      tools:replace="android:allowBackup"
+      android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+      tools:replace="android:allowBackup,android:appComponentFactory"
       xmlns:tools="http://schemas.android.com/tools">
 
       <activity
